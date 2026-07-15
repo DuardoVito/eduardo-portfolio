@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="CASE 04 — SUBSTITUIR IMAGEM">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#004F70"/>
+      <stop offset="1" stop-color="#003A54"/>
+    </linearGradient>
+    <pattern id="stripes5" width="26" height="26" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="26" height="26" fill="transparent"/>
+      <line x1="0" y1="0" x2="0" y2="26" stroke="#FB5F2E" stroke-width="7" stroke-opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg5)"/>
+  <rect width="800" height="1000" fill="url(#stripes5)"/>
+  <g transform="translate(400.0,454.0)" opacity="0.9">
+  <rect x="-34" y="-26" width="68" height="52" rx="8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="0" cy="-2" r="14" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="-14" y="-38" width="28" height="12" rx="3" fill="#FFFFFF"/>
+</g>
+  <text x="400.0" y="534.0" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="22.400000000000002" font-weight="700" fill="#FFFFFF" letter-spacing="1">CASE 04 — SUBSTITUIR IMAGEM</text>
+  <text x="400.0" y="562.8" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="16.0" fill="#FB5F2E" letter-spacing="2">800 × 1000 PX</text>
+</svg>
